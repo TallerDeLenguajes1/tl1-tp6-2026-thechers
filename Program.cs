@@ -29,3 +29,4 @@ if (resultado)
         nuevoNum = (nuevoNum * 10) + i;
      Console.WriteLine($"El numero es: {nuevoNum}");
 }
+
