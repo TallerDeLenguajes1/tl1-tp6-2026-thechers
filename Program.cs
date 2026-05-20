@@ -199,9 +199,84 @@ if (verificador)
         Console.WriteLine("No se ingreso un numero. Reintente");
     }
         
-
-        
-        
-
-
 }
+
+//Ejercicio 4
+
+Console.WriteLine("Ingrese una frase: ");
+string frase = Console.ReadLine();
+
+//Longitud de frase
+int longFrase = frase.Length;
+
+Console.WriteLine($"La longitud de la frase es: {longFrase}");
+
+//Concatenacion
+Console.WriteLine("Ingrese otra frase: ");
+string frase2 = Console.ReadLine();
+Console.WriteLine($"Frases concatenadas: {frase}{frase2}");
+
+//Subcadena
+string subCadena = frase.Substring(0,6);
+Console.WriteLine($"La subcadena de frase es: {subCadena}");
+
+//Convertir operacion a cadena
+int sumatoria = j + k;
+
+string sumaCadena = sumatoria.ToString();
+
+string numero1 = j.ToString();
+
+string numero2 = k.ToString();
+
+Console.WriteLine($"La suma de {numero1} y {numero2} es {sumaCadena}");
+
+//Ciclo Foreach
+
+Console.WriteLine("Mostrando con Foreach:");
+
+foreach (char letra in frase)
+{
+    Console.WriteLine(letra);
+}
+
+//Buscar ocurrencias
+Console.WriteLine("Ingrese una palabra clave para buscar coincidencias: ");
+string ocurrencia = Console.ReadLine();
+
+int indice = frase.IndexOf(ocurrencia);
+
+if (indice != -1)
+{
+    Console.WriteLine("Se encontro coincidencia");
+}
+else
+{
+    Console.WriteLine("No se encontro coincidencia"); 
+}
+
+
+//Convertir a mayusculas
+string conMayus = frase.ToUpper();
+
+Console.WriteLine($"La frase en mayusculas es: {conMayus}");
+
+//Convertir a minusculas
+string conMinus = frase.ToLower();
+
+Console.WriteLine($"La frase en minusculas es: {conMinus}");
+
+//Dividir con split()
+Console.WriteLine("Ingrese una cadena con algunos caracteres: ");
+
+string cadenaSimbolos = Console.ReadLine();
+
+string[] cadenaSeparada = cadenaSimbolos.Split(" ");
+
+foreach (string palabra in cadenaSeparada)
+{
+    Console.WriteLine($"{palabra}");
+}
+
+//Ecuacion y resolucion a cadena
+
