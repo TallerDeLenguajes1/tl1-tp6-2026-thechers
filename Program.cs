@@ -280,3 +280,49 @@ foreach (string palabra in cadenaSeparada)
 
 //Ecuacion y resolucion a cadena
 
+Console.WriteLine("Ingrese una ecuacion simple: ");
+string ecuacion = Console.ReadLine();
+int primerComponente;
+int segundoComponente;
+
+foreach (char operador in ecuacion)
+{
+    switch (operador)
+    {
+        case '+': 
+                string[] elementosSuma = ecuacion.Split('+');
+                primerComponente = int.Parse(elementosSuma[0]);
+                segundoComponente = int.Parse(elementosSuma[1]);
+                sumar = primerComponente + segundoComponente;
+                Console.WriteLine($"La suma de {primerComponente} + {segundoComponente} es {sumar}");
+
+            break;
+
+        case '-': 
+                string[] elementosResta = ecuacion.Split('-');
+                primerComponente = int.Parse(elementosResta[0]);
+                segundoComponente = int.Parse(elementosResta[1]);
+                restar = primerComponente - segundoComponente;
+                Console.WriteLine($"La suma de {primerComponente} + {segundoComponente} es {restar}");
+            break;
+        
+        case '*': 
+                string[] elementosProd = ecuacion.Split('*');
+                primerComponente = int.Parse(elementosProd[0]);
+                segundoComponente = int.Parse(elementosProd[1]);
+                multiplicar = primerComponente * segundoComponente;
+                Console.WriteLine($"La suma de {primerComponente} + {segundoComponente} es {multiplicar}");
+            break;
+        
+        case '/': 
+                string[] elementosDiv = ecuacion.Split('/');
+                primerComponente = int.Parse(elementosDiv[0]);
+                segundoComponente = int.Parse(elementosDiv[1]);
+                dividir = primerComponente / segundoComponente;
+                Console.WriteLine($"La suma de {primerComponente} + {segundoComponente} es {dividir}");
+            break;
+        
+    }
+
+
+}
